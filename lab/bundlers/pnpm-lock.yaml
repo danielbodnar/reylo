@@ -1705,7 +1705,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.10.0:
-    resolution: {integrity: sha512-w1aiOKwKuRgtwAReIIj89puqg+I7GvX4IbLrvmhXbzQsj1+Zwi4VO3+fa6ZF91TWSjIxoEkKnMeHcLEODK5ZXA==}
+    resolution: {integrity: sha512-PvthADBX5ClfZoA5SF6Zs9Kne8ALuBNVe0zhlh8f+FwyTvGfeYhbN+B32h1OJHD+QNYMbBEiRM2R6DgbSY6hNA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.10.0/e4b45f0c-71a2-4bc6-9fe4-0378e1dd2288/5435d265-a4db-4af9-8e1f-95b2dfdfd475/shell-quote-1.10.0.tgz}
     engines: {node: '>= 0.4'}
 
   side-channel-list@1.0.1:
