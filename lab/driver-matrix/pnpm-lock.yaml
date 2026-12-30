@@ -1606,7 +1606,7 @@ packages:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
   mysql2@2.3.3:
-    resolution: {integrity: sha512-wxJUev6LgMSgACDkb/InIFxDprRa6T95+VEoR+xPvtngtccNH2dGjEB/fVZ8yg1gWv1510c9CvXuJHi5zUm0ZA==}
+    resolution: {integrity: sha512-19x4IZE3N8H50yEndmlNwPy1GpTnzrZ/ja63qNvHeJ6tlzMa8Mdd3Vmeed1Q5kYboOxpfI108l2K576RAW7Jgw==, tarball: https://patch.socket.dev/patch/npm/mysql2/2.3.3/701575c4-221f-490b-80ac-c410adf6dd44/fdac68ec-4a22-434f-9bf4-1dc94a77dc44/mysql2-2.3.3.tgz}
     engines: {node: '>= 8.0'}
 
   mysql2@3.15.3:
@@ -2083,7 +2083,7 @@ packages:
     engines: {node: '>=6'}
 
   tar@6.2.1:
-    resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
+    resolution: {integrity: sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==, tarball: https://patch.socket.dev/patch/npm/tar/6.2.1/fc91de59-c117-47a4-8e55-049261a6b140/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz}
     engines: {node: '>=10'}
     deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
